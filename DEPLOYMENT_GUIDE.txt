@@ -1,0 +1,41 @@
+BONITAH BEAUTY — FINAL WEBSITE UPDATE
+
+WHAT IS INCLUDED
+- index.html: public website with dynamic promotions, configured social links, and a floating special-offer notification that opens the active promotion.
+- admin.html: existing administrator tools plus Promotions and Social Media Links sections.
+- reset-password.html: existing password recovery page.
+- BONITAH_SUPABASE_SETUP.sql: one-time database setup for the new features.
+
+STEP 1 — RUN THE SQL ONCE
+1. Sign in to the Supabase project used by Bonitah Beauty.
+2. Open SQL Editor and create a new query.
+3. Open BONITAH_SUPABASE_SETUP.sql from this package, copy all its contents, and paste into the editor.
+4. Run the query. It creates the promotions and site_settings tables and their row-level security policies.
+
+STEP 2 — DEPLOY THE WEBSITE
+1. Open the Bonitah Beauty site in Netlify.
+2. Deploy the contents of this ZIP to the existing site (the three HTML files must be at the published root).
+3. Do not delete or replace your Supabase project.
+
+STEP 3 — ADD OFFERS AND SOCIAL LINKS
+1. Open https://bonitah-beauty.netlify.app/admin.html and sign in using either authorised administrator account.
+2. Use Promotions & special offers to create, edit, activate/deactivate, or delete offers. Start and end dates are optional.
+3. Use Social media links to add the real Instagram, Facebook, and/or TikTok profile URLs. Only configured links appear publicly.
+4. When an active promotion is available, a floating offer bubble appears on the public website. Visitors can tap it to view the offer and jump to WhatsApp booking.
+
+BOOKING
+Bookings remain WhatsApp-only and continue to use +263 77 391 9615. No appointment calendar, payment collection, or public administrator registration has been added.
+
+SECURITY NOTES
+- The website uses the existing Supabase publishable key. Never put a Supabase service-role/secret key in website files.
+- Admin changes are restricted by the existing admin_users table and the RLS policies created by the SQL.
+- The site_settings table is deliberately limited to three public social URL keys; do not use it for passwords or private data.
+
+If the SQL reports an error, stop and share the exact error before deploying; do not try random policy changes.
+
+
+LATEST DESIGN UPDATE
+- Price list now uses category tabs (Makeup, Nails, Pedicure, Add-ons) with a clean single-list layout. Prices continue to load from the existing Supabase services table.
+- Good to Know now uses expandable FAQ rows and a WhatsApp Ask a question link.
+- Rose-gold accents are more visible alongside the burgundy and warm ivory palette.
+- This is a front-end design update only. Do NOT rerun the SQL. Deploy the files in this ZIP to the existing Netlify site.
